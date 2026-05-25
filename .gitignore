@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Данные (конфиденциальность + размер)
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# Обученные модели (большой размер)
+*.pkl
+*.joblib
+
+# Метрики и графики (воспроизводимы из кода)
+reports/figures/*.png
+reports/metrics/*.json
+reports/metrics/*.csv
+reports/metrics/*.parquet
+
+# Системные
+*.log
+.DS_Store
+Thumbs.db
+
+# PDF-файлы диплома и презентации
+*.pdf
+
+# Cursor IDE
+.cursor/
