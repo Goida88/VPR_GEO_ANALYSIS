@@ -36,9 +36,6 @@ python scripts\04b_external_municipal.py  # муниципальные socio-eco
 python scripts\05_build_features.py
 python scripts\06_train_models.py
 python scripts\07_evaluate.py
-
-# итоговый ноутбук
-jupyter lab notebooks\report.ipynb
 ```
 
 ## Уровни анализа
